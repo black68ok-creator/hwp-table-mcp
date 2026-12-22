@@ -1,0 +1,7 @@
+.venv
+__pycache__
+*.pyc
+.pytest_cache
+hwp5spec.pdf
+hwp5spec.txt
+storage

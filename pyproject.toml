@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hwp-table-mcp"
+version = "0.1.0"
+description = "Extract complex tables (merged cells, multi-row headers) from Korean HWPX/HWP documents to JSON, Markdown and CSV - MCP server + REST API"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+  "olefile>=0.47",
+  "lxml>=5.0",
+  "fastapi>=0.110",
+  "uvicorn>=0.29",
+  "python-multipart>=0.0.9",
+  "mcp>=1.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx>=0.27"]
+
+[project.scripts]
+hwp-table-mcp = "hwp_table_mcp.mcp_server:main"
+hwp-table-api = "hwp_table_mcp.api:main"
+hwp-table = "hwp_table_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["hwp_table_mcp*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

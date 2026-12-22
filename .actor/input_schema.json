@@ -1,0 +1,13 @@
+{
+  "title": "HWP/HWPX table extractor input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "fileBase64": {"title": "File (Base64)", "type": "string", "description": "Base64-encoded .hwpx or .hwp file", "editor": "textarea"},
+    "fileUrl": {"title": "File URL", "type": "string", "description": "Public URL of a .hwpx or .hwp file", "editor": "textfield"},
+    "outputFormat": {"title": "Output format", "type": "string", "enum": ["json", "markdown", "csv", "text"], "default": "json", "editor": "select"},
+    "tablesOnly": {"title": "Tables only", "type": "boolean", "default": true, "editor": "checkbox"},
+    "tableIndex": {"title": "Table index", "type": "integer", "description": "Return only this table (0-based)", "editor": "number"},
+    "includeNested": {"title": "Include nested tables", "type": "boolean", "default": true, "editor": "checkbox"}
+  }
+}

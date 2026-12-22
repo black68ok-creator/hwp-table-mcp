@@ -1,0 +1,9 @@
+{
+  "actorSpecification": 1,
+  "name": "hwp-hwpx-table-extractor",
+  "title": "HWP / HWPX Complex Table to JSON, Markdown & CSV",
+  "description": "Extract complex Korean HWP/HWPX tables (merged cells, multi-row headers) into structured JSON, Markdown or CSV for AI agents.",
+  "version": "0.1",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}
