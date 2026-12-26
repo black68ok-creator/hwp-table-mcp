@@ -1,5 +1,21 @@
 # HWP / HWPX Complex Table → JSON, Markdown & CSV (MCP Server + REST API)
 
+
+<!-- growth-hook-20261227 -->
+> **Korean HWP and HWPX tables break when merged cells are flattened wrong.** A procurement or finance agent then reads the wrong amount under the wrong header.
+>
+> **한글 HWP/HWPX 표는 병합 셀을 잘못 펼치면 열이 밀립니다.** 조달·재무 에이전트가 다른 머리글 아래의 금액을 읽게 됩니다.
+
+**Quickstart / 빠른 시작:**
+
+```bash
+pip install -r requirements.txt
+python -m hwp_table_mcp.cli fixtures/procurement_complex.hwpx --tables --format markdown
+```
+
+- **Related kit ($17) / 관련 키트:** [Agent Memory Guard & Scoped MCP Trust Harness v1](https://apricotgeranium.gumroad.com/l/qoscaq) — for agents that read untrusted documents and then write memory or call MCP tools.
+- **Free starter ($0) / 무료 스타터:** [Free AI Agent Quickstart Pack v1](https://apricotgeranium.gumroad.com/l/gdzrd)
+
 Turn Korean **HWPX** (`.hwpx`, KS X 6101 OWPML) and legacy **HWP 5.x** (`.hwp`, OLE2 binary) documents into
 structured data that AI agents can reason over: **merged cells (`colSpan`/`rowSpan`) resolved into a clean 2D grid**,
 multi-row headers flattened, Korean amounts/units typed, and output as JSON, GitHub-flavored Markdown or CSV.
